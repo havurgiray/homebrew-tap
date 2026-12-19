@@ -1,6 +1,6 @@
 cask "aht" do
-  version "0.17.3"
-  sha256 "25bb09c848871b832c5328a4e5af114c650ab5dfd91ba12ca8d6769cd27fe18e"
+  version "0.17.4"
+  sha256 "b5ef9a17582f9b72cc43e6d1c3514f53c8fa9193aa52f6794844026aefd77111"
 
   url "https://github.com/havurgiray/agent-history-tether/releases/download/v#{version}/aht-#{version}-macos-universal.zip"
   name "agent-history-tether"
